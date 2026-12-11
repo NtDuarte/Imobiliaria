@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JC Nascimento Imóveis – Belford Roxo</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --navy: #0d1b4b;
-            --navy-mid: #1a2e6c;
-            --gold: #e8a920;
-            --gold-light: #fbd262;
+            --navy: #111e29;
+            --navy-mid: #253846;
+            --gold: #bd9b60;
+            --gold-light: #e6d1a6;
             --green: #1db954;
             --white: #ffffff;
-            --off-white: #f7f5f0;
+            --off-white: #f8f5ef;
             --gray-light: #e8e6e0;
             --gray-text: #6b6860;
             --text: #1a1814;
@@ -30,9 +30,9 @@
         header.scrolled { height: 60px; box-shadow: 0 4px 30px rgba(0,0,0,0.3); }
 
         .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-        .logo-icon { width: 40px; height: 40px; background: var(--gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: var(--navy); font-weight: 900; font-family: 'Playfair Display', serif; }
+        .logo-icon { width: 40px; height: 40px; background: var(--gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: var(--navy); font-weight: 900; font-family: 'Cormorant Garamond', serif; }
         .logo-text { line-height: 1.1; }
-        .logo-text strong { display: block; font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--white); letter-spacing: 0.5px; }
+        .logo-text strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--white); letter-spacing: 0.5px; }
         .logo-text span { font-size: 0.65rem; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; font-weight: 500; }
 
         nav { display: flex; align-items: center; gap: 8px; }
@@ -52,12 +52,12 @@
         .hero-content { max-width: 1200px; margin: 0 auto; padding: 0 40px; padding-top: 70px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; width: 100%; }
         .hero-left { color: white; }
         .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(232,169,32,0.15); border: 1px solid rgba(232,169,32,0.4); color: var(--gold-light); padding: 6px 16px; border-radius: 50px; font-size: 0.75rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 24px; }
-        .hero-title { font-family: 'Playfair Display', serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+        .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
         .hero-title em { font-style: normal; color: var(--gold); }
         .hero-subtitle { font-size: 1rem; color: rgba(255,255,255,0.75); line-height: 1.7; margin-bottom: 36px; max-width: 440px; }
         .hero-stats { display: flex; gap: 32px; margin-bottom: 36px; }
         .hero-stat { display: flex; flex-direction: column; }
-        .hero-stat-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--gold); line-height: 1; }
+        .hero-stat-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 700; color: var(--gold); line-height: 1; }
         .hero-stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.6); margin-top: 4px; }
         .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
@@ -68,7 +68,7 @@
 
         /* SEARCH CARD */
         .hero-search-card { background: white; border-radius: 20px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.25); }
-        .search-card-title { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--navy); margin-bottom: 6px; font-weight: 700; }
+        .search-card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--navy); margin-bottom: 6px; font-weight: 700; }
         .search-card-sub { font-size: 0.82rem; color: var(--gray-text); margin-bottom: 24px; }
         .search-tabs { display: flex; gap: 4px; margin-bottom: 20px; background: var(--off-white); padding: 4px; border-radius: 8px; }
         .search-tab { flex: 1; padding: 9px; text-align: center; font-size: 0.82rem; font-weight: 600; border-radius: 6px; cursor: pointer; transition: all 0.2s; color: var(--gray-text); border: none; background: transparent; }
@@ -94,7 +94,7 @@
         .catalog { max-width: 1200px; margin: 0 auto; padding: 70px 40px; }
         .section-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 36px; flex-wrap: wrap; gap: 16px; }
         .section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
-        .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 3vw, 2.3rem); color: var(--navy); font-weight: 700; line-height: 1.2; }
+        .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 3vw, 2.3rem); color: var(--navy); font-weight: 700; line-height: 1.2; }
         .filter-bar { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
         .filter-btn { padding: 8px 18px; border-radius: 50px; border: 1.5px solid var(--gray-light); background: white; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.2s; color: var(--gray-text); font-family: 'DM Sans', sans-serif; }
         .filter-btn.active, .filter-btn:hover { background: var(--navy); color: white; border-color: var(--navy); }
@@ -119,14 +119,14 @@
         .card-fav { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; background: rgba(255,255,255,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; font-size: 0.9rem; color: #ccc; border: none; }
         .card-fav:hover, .card-fav.active { color: #e74c3c; transform: scale(1.1); }
         .card-content { padding: 20px; }
-        .card-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+        .card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
         .card-location { font-size: 0.8rem; color: var(--gray-text); display: flex; align-items: center; gap: 5px; margin-bottom: 14px; }
         .card-location i { color: var(--gold); font-size: 0.75rem; }
         .card-features { display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid var(--gray-light); border-bottom: 1px solid var(--gray-light); margin-bottom: 14px; }
         .card-feature { display: flex; align-items: center; gap: 5px; font-size: 0.78rem; color: var(--gray-text); }
         .card-feature i { color: var(--navy); font-size: 0.8rem; }
         .card-footer { display: flex; align-items: center; justify-content: space-between; }
-        .card-price { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--navy); }
+        .card-price { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 700; color: var(--navy); }
         .card-price small { display: block; font-size: 0.65rem; font-family: 'DM Sans', sans-serif; font-weight: 500; color: var(--gray-text); margin-bottom: 2px; }
         .btn-card-zap { display: flex; align-items: center; gap: 6px; background: var(--green); color: white; padding: 9px 14px; border-radius: 8px; font-size: 0.78rem; font-weight: 700; text-decoration: none; border: none; cursor: pointer; transition: all 0.2s; }
         .btn-card-zap:hover { background: #18a348; transform: translateY(-1px); }
@@ -208,10 +208,10 @@
         .modal-thumb.active, .modal-thumb:hover { opacity: 1; border-color: var(--gold); }
         .modal-body { padding: 28px 32px; }
         .modal-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; gap: 20px; flex-wrap: wrap; }
-        .modal-title { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+        .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
         .modal-location { font-size: 0.85rem; color: var(--gray-text); display: flex; align-items: center; gap: 5px; }
         .modal-price { text-align: right; }
-        .modal-price-value { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--navy); font-weight: 700; }
+        .modal-price-value { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: var(--navy); font-weight: 700; }
         .modal-price-label { font-size: 0.75rem; color: var(--gray-text); }
         .modal-features { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px 0; border-top: 1px solid var(--gray-light); border-bottom: 1px solid var(--gray-light); margin-bottom: 20px; }
         .modal-feature { display: flex; align-items: center; gap: 7px; background: var(--off-white); padding: 8px 14px; border-radius: 8px; font-size: 0.82rem; font-weight: 500; }
@@ -254,7 +254,7 @@
         }
 
         .anunciar-hero h2 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: clamp(1.8rem, 3.5vw, 2.8rem);
             color: white;
             font-weight: 700;
@@ -376,7 +376,7 @@
         .form-page.active { display: block; }
 
         .form-page-title {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.25rem;
             color: var(--navy);
             font-weight: 700;
@@ -734,9 +734,9 @@
         .foto-1 { align-self: start; }
         .foto-2 { align-self: end; margin-top: 120px; }
         .about-img-badge { position: absolute; bottom: -20px; right: -20px; background: var(--gold); color: var(--navy); padding: 20px; border-radius: 14px; text-align: center; box-shadow: 0 8px 24px rgba(232,169,32,0.4); }
-        .about-img-badge-num { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 900; line-height: 1; }
+        .about-img-badge-num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 900; line-height: 1; }
         .about-img-badge-text { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.5px; opacity: 0.8; }
-        .about-text h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+        .about-text h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--navy); font-weight: 700; margin-bottom: 6px; }
         .about-text .section-label { margin-bottom: 12px; }
         .about-text p { color: var(--gray-text); font-size: 0.93rem; line-height: 1.8; margin-bottom: 16px; }
         .creci-badge { display: inline-flex; align-items: center; gap: 10px; background: var(--off-white); border: 1px solid var(--gray-light); padding: 12px 18px; border-radius: 10px; margin-bottom: 24px; }
@@ -750,7 +750,7 @@
 
         /* CTA */
         .cta-section { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); padding: 70px 40px; text-align: center; }
-        .cta-section h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: white; font-weight: 700; margin-bottom: 12px; }
+        .cta-section h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: white; font-weight: 700; margin-bottom: 12px; }
         .cta-section p { font-size: 0.95rem; color: rgba(255,255,255,0.65); max-width: 480px; margin: 0 auto 32px; line-height: 1.7; }
         .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
         .btn-zap-cta { display: inline-flex; align-items: center; gap: 10px; background: #25d366; color: white; padding: 15px 32px; border-radius: 10px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: all 0.25s; }
@@ -759,7 +759,7 @@
         /* FOOTER */
         footer { background: #050d24; color: rgba(255,255,255,0.6); padding: 40px; }
         .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
-        .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: white; font-weight: 700; }
+        .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: white; font-weight: 700; }
         .footer-logo span { color: var(--gold); }
         footer p { font-size: 0.8rem; }
         footer strong { color: var(--gold); }
@@ -836,7 +836,7 @@
         }
 
         .sucesso-title {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.6rem;
             color: var(--navy);
             font-weight: 700;
@@ -1495,7 +1495,162 @@
                 background: #050d24;
             }
         }
-</style>
+
+        .card-details {
+            background: none;
+            border: 0;
+            color: inherit;
+            cursor: pointer;
+            font: inherit;
+            padding: 0;
+            text-align: left;
+        }
+        .card-details:hover { text-decoration: underline; }
+        .card-details:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+        .modal-thumb:focus-visible { outline: 2px solid white; outline-offset: 2px; opacity: 1; }
+        .modal-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+    
+        .hero-search-card { border: 1px solid rgba(232,169,32,.24); }
+        .card { border-color: #e2e7ee; box-shadow: 0 6px 22px rgba(13,27,75,.07); }
+        .card-img-wrapper, .modal-main-img { background: #151e2e; }
+        .foto-imovel, .modal-main-img, .modal-thumb img {
+            filter: brightness(1.05) contrast(1.035) saturate(1.025);
+        }
+        .card-fav[aria-pressed="true"] { color: #b52242; }
+        .modal-main-img { height: clamp(220px, 50svh, 540px); object-fit: contain; }
+        .modal-thumb { background: #111b2e; padding: 0; }
+        button.hamburger { background: transparent; border: 0; }
+        button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+            outline: 2px solid #b97607;
+            outline-offset: 3px;
+        }
+        .amenidade-item:focus-within { outline: 2px solid #b97607; outline-offset: 2px; }
+        .amenidade-item input { display: block; position: absolute; opacity: 0; width: 1px; height: 1px; }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+        }
+    
+        /* Identidade visual */
+        header {
+            background: rgba(17, 30, 41, .96);
+            border-bottom-color: rgba(230, 209, 166, .22);
+        }
+        .logo-icon {
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
+            border-radius: 2px;
+            font-size: 1.55rem;
+            font-weight: 700;
+        }
+        .logo-text strong { font-size: 1.28rem; letter-spacing: .01em; }
+        .logo-text span { color: var(--gold-light); }
+        .nav-cta, .nav-anunciar { border-radius: 2px; }
+        .nav-anunciar {
+            background: transparent !important;
+            border-color: rgba(230, 209, 166, .4) !important;
+        }
+
+        .hero {
+            background-image: linear-gradient(95deg, rgba(12, 23, 32, .93), rgba(12, 23, 32, .62) 54%, rgba(12, 23, 32, .23)),
+                url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80');
+        }
+        .hero::before { display: none; }
+        .hero-badge {
+            border: 0;
+            border-left: 1px solid var(--gold);
+            border-radius: 0;
+            padding: 4px 0 4px 12px;
+            background: transparent;
+            color: var(--gold-light);
+        }
+        .hero-title {
+            font-size: clamp(3.1rem, 6.15vw, 6rem);
+            line-height: .91;
+            font-weight: 600;
+            letter-spacing: -.034em;
+            text-wrap: balance;
+        }
+        .hero-title em { font-weight: 500; font-style: italic; color: var(--gold-light); }
+        .hero-subtitle { color: #ece8df; margin-top: 22px; max-width: 42ch; }
+        .hero-stats {
+            border-top: 1px solid rgba(230, 209, 166, .32);
+            padding-top: 18px;
+            max-width: 26rem;
+        }
+        .hero-stat-num { color: var(--gold-light); font-size: 2.25rem; font-weight: 600; }
+        .hero-stat-label { color: #e6ded2; }
+        .btn-primary, .btn-outline, .btn-search { border-radius: 2px; }
+        .btn-primary:hover { box-shadow: 0 8px 26px rgba(0, 0, 0, .16); }
+        .hero-search-card {
+            background: #fdfbf7;
+            border-color: #d8c6a5;
+            border-radius: 3px;
+            box-shadow: 0 16px 54px rgba(0, 0, 0, .26);
+        }
+        .search-card-title { font-size: 2.25rem; font-weight: 600; margin-bottom: 14px; }
+        .search-tabs {
+            background: transparent;
+            padding: 0;
+            border-bottom: 1px solid #ded5c6;
+            border-radius: 0;
+        }
+        .search-tab { border-radius: 0; border-bottom: 2px solid transparent; }
+        .search-tab.active { background: transparent; color: var(--navy); border-bottom-color: #96713b; }
+        .search-field select, .search-field input { border-radius: 2px; border: 1px solid #ded5c6; }
+
+        .services-strip { border-top: 1px solid #39444a; }
+        .service-icon { color: var(--gold-light); background: rgba(189, 155, 96, .12); }
+        .catalog { max-width: 1280px; padding-block: clamp(56px, 8vw, 108px); }
+        #catalogo, #anunciar, #sobre { scroll-margin-top: 76px; }
+        .section-header { margin-bottom: 18px; }
+        .section-title { font-size: clamp(2.65rem, 5.25vw, 4.8rem); font-weight: 600; letter-spacing: -.03em; }
+        .catalog-total { color: var(--gray-text); margin-top: 4px; font-size: .85rem; }
+        .filter-bar { padding-bottom: 18px; border-bottom: 1px solid #ded5c6; }
+        .filter-btn, .view-toggle, .view-btn { border-radius: 2px; }
+        .card {
+            border-radius: 3px;
+            border: 1px solid #ded5c6;
+            box-shadow: none;
+            background: #fffdf9;
+        }
+        .card:hover { transform: translateY(-3px); border-color: #bd9b60; box-shadow: 0 12px 24px rgba(17, 30, 41, .08); }
+        .card-img-wrapper { aspect-ratio: 4 / 3; background: #192630; }
+        .foto-imovel, #lista-imoveis.list-view .foto-imovel {
+            height: 100%;
+            object-fit: cover;
+            background: #192630;
+        }
+        .modal-main-img { background: #111e29; }
+        .badge { border-radius: 2px; letter-spacing: .085em; }
+        .badge-tipo { background: #111e29; }
+        .badge-venda { background: var(--gold-light); }
+        .card-content { padding: clamp(16px, 2vw, 25px); }
+        .card-title { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.05; font-weight: 700; }
+        .card-price { font-size: 1.8rem; line-height: 1.05; }
+        .card-features { flex-wrap: wrap; column-gap: 14px; row-gap: 7px; }
+        .btn-card-zap { background: transparent; border: 1px solid #bba785; border-radius: 2px; color: var(--navy); }
+        .btn-card-zap:hover { background: var(--navy); border-color: var(--navy); color: white; }
+        .about { background: #f0e9dd; }
+        .about-img-wrap img, .anunciar-form-card, .modal-box { border-radius: 3px; }
+        .about-text h2, .anunciar-hero h2 { font-weight: 600; letter-spacing: -.02em; }
+        footer { background: #111e29; border-top: 1px solid #39444a; }
+
+        @media (min-width: 901px) {
+            .hero { min-height: max(690px, 86svh); height: auto; }
+            .hero-content { max-width: 1280px; grid-template-columns: minmax(0, 1fr) minmax(345px, 420px); padding-block: 120px 72px; }
+        }
+        @media (max-width: 768px) {
+            .hero-content { padding-inline: clamp(18px, 5vw, 32px); gap: 30px; }
+            .hero-title { font-size: clamp(2.9rem, 12vw, 4.7rem); }
+            .hero-left { text-align: left; }
+            .hero-subtitle { margin-top: 16px; }
+            .hero-actions { justify-content: flex-start; }
+            .hero-stat-num { font-size: 1.8rem; }
+            .hero-search-card { width: 100%; }
+            .card:hover { transform: none; }
+        }
+    </style>
 </head>
 <body>
 
@@ -1524,9 +1679,9 @@
         </a>
     </nav>
 
-    <div class="hamburger" onclick="toggleMobileNav()" id="hamburger">
+    <button type="button" class="hamburger" onclick="toggleMobileNav()" id="hamburger" aria-label="Menu de navegação" aria-controls="mobile-nav" aria-expanded="false">
         <span></span><span></span><span></span>
-    </div>
+    </button>
 </header>
 
 <!-- MOBILE NAV -->
@@ -1548,11 +1703,10 @@
                 Belford Roxo & Região · RJ
             </div>
             <h1 class="hero-title">
-                Seu novo lar<br>em <em>Belford Roxo</em><br>te espera
+                Encontre seu lugar<br>em <em>Belford Roxo.</em>
             </h1>
             <p class="hero-subtitle">
-                Há 41 anos conectando famílias aos seus imóveis ideais. 
-                Segurança jurídica, expertise contábil e atendimento personalizado em cada negócio.
+                Consultoria imobiliária para comprar, vender e alugar em Belford Roxo e região. Atendimento próximo desde 1985.
             </p>
             <div class="hero-stats">
                 <div class="hero-stat">
@@ -1570,7 +1724,7 @@
             </div>
             <div class="hero-actions">
                 <a href="#catalogo" class="btn-primary">
-                    <i class="fas fa-search"></i> Ver Imóveis
+                    Explorar imóveis <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
                 <a href="https://wa.me/5521964495359" target="_blank" class="btn-outline">
                     <i class="fab fa-whatsapp"></i> Falar com Corretor
@@ -1578,18 +1732,17 @@
             </div>
         </div>
 
-        <div class="hero-search-card">
+        <form class="hero-search-card" id="busca-imoveis">
             <p class="search-card-title">Buscar Imóvel</p>
-            <p class="search-card-sub">Encontre exatamente o que você procura</p>
-
+            
             <div class="search-tabs">
-                <button class="search-tab active" onclick="setTab(this,'comprar')">Comprar</button>
-                <button class="search-tab" onclick="setTab(this,'alugar')">Alugar</button>
-                <button class="search-tab" onclick="setTab(this,'todos')">Todos</button>
+                <button type="button" class="search-tab" onclick="setTab(this,'comprar')">Comprar</button>
+                <button type="button" class="search-tab" onclick="setTab(this,'alugar')">Alugar</button>
+                <button type="button" class="search-tab active" onclick="setTab(this,'todos')">Todos</button>
             </div>
 
             <div class="search-field">
-                <label>Tipo de imóvel</label>
+                <label for="filtro-tipo">Tipo de imóvel</label>
                 <select id="filtro-tipo">
                     <option value="todos">Todos os tipos</option>
                     <option value="casa">Casa</option>
@@ -1600,23 +1753,23 @@
             </div>
 
             <div class="search-field">
-                <label>Bairro ou região</label>
+                <label for="busca-bairro">Bairro ou região</label>
                 <input type="text" id="busca-bairro" placeholder="Ex: Heliópolis, Centro, Areia Branca...">
             </div>
 
             <div class="search-fields-row">
                 <div class="search-field">
-                    <label>Preço máximo</label>
+                    <label for="filtro-preco">Preço máximo</label>
                     <select id="filtro-preco">
                         <option value="">Qualquer</option>
                         <option value="200000">Até R$ 200k</option>
                         <option value="300000">Até R$ 300k</option>
                         <option value="500000">Até R$ 500k</option>
-                        <option value="1000000">Acima de R$ 500k</option>
+                        <option value="1000000">Até R$ 1 milhão</option>
                     </select>
                 </div>
                 <div class="search-field">
-                    <label>Quartos</label>
+                    <label for="filtro-quartos">Quartos</label>
                     <select id="filtro-quartos">
                         <option value="">Qualquer</option>
                         <option value="1">1+</option>
@@ -1626,10 +1779,10 @@
                 </div>
             </div>
 
-            <button class="btn-search" onclick="filtrar()">
+            <button type="submit" class="btn-search">
                 <i class="fas fa-search"></i> Buscar Imóveis
             </button>
-        </div>
+        </form>
     </div>
 </section>
 
@@ -1667,8 +1820,8 @@
 <section class="catalog" id="catalogo">
     <div class="section-header">
         <div>
-            <p class="section-label">Portfólio</p>
-            <h2 class="section-title">Nossos Imóveis Disponíveis</h2>
+            <h2 class="section-title">Imóveis disponíveis</h2>
+            <p id="total-imoveis" class="catalog-total" role="status"></p>
         </div>
         <div class="view-toggle">
             <button class="view-btn active" onclick="setView('grid', this)" title="Grade">
@@ -1896,10 +2049,10 @@
             <!-- SUCESSO -->
             <div class="form-sucesso" id="form-sucesso">
                 <div class="sucesso-icon"><i class="fas fa-check"></i></div>
-                <div class="sucesso-title">Anúncio enviado com sucesso!</div>
-                <p class="sucesso-text">Recebemos as informações do seu imóvel. Nossa equipe vai analisar e entrar em contato pelo WhatsApp em até 24 horas.</p>
-                <a href="https://wa.me/5521964495359" target="_blank" class="btn-zap-modal" style="max-width:320px;margin:0 auto">
-                    <i class="fab fa-whatsapp" style="font-size:1.2rem"></i> Confirmar pelo WhatsApp agora
+                <div class="sucesso-title">Mensagem pronta para enviar</div>
+                <p class="sucesso-text">Envie a mensagem no WhatsApp e anexe as fotos do imóvel na conversa.</p>
+                <a id="link-envio-anuncio" href="https://wa.me/5521964495359" target="_blank" rel="noopener" class="btn-zap-modal" style="max-width:320px;margin:0 auto">
+                    <i class="fab fa-whatsapp" style="font-size:1.2rem"></i> Abrir WhatsApp
                 </a>
             </div>
 
@@ -1997,8 +2150,8 @@
 
 <!-- MODAL -->
 <div class="modal-overlay" id="modal-overlay" onclick="handleOverlayClick(event)">
-    <div class="modal-box" id="modal-box">
-        <button class="modal-close" onclick="fecharModal()">
+    <div class="modal-box" id="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" aria-label="Fechar detalhes" onclick="fecharModal()">
             <i class="fas fa-times"></i>
         </button>
         <div id="modal-body"></div>
@@ -2007,105 +2160,11 @@
 
 <script>
 // ─── DADOS ───────────────────────────────────────────
-/**
- * ─── CADASTRO DOS IMÓVEIS ──────────────────────────
- *
- * Duarte, aqui está o coração dos anúncios do site.
- *
- * COMO FUNCIONA A PARTE DAS FOTOS:
- * 1. Deixe este arquivo index.html no mesmo nível da pasta img.
- *    Exemplo:
- *      index.html
- *      img/
- *        Casa em Itaipú/
- *        Apartamento Bom Pastor/
- *        Apartamento Copa/
- *        Apartamento Proximo Bauru/
- *        Casa em Nova Piam/
- *        Casa Nilopolis/
- *        Galpao Belford Roxo/
- *        Predio a venda/
- *        Apartamento Centro Bel/
- *
- *    Observação: o nome de cada pasta em disco precisa ser IDÊNTICO
- *    (acentos incluídos) ao valor de "pastaFotos" de cada imóvel logo abaixo.
- *
- * 2. Dentro de cada pasta, coloque as fotos em sequência:
- *      1.jpeg, 2.jpeg, 3.jpeg... até 30.jpeg
- *
- * 3. O site monta automaticamente os caminhos das imagens com base no nome da pasta.
- *    Exemplo: gerarImagensDaPasta("Apartamento Bom Pastor") cria:
- *      img/Apartamento Bom Pastor/1.jpeg
- *      img/Apartamento Bom Pastor/2.jpeg
- *      img/Apartamento Bom Pastor/3.jpeg
- *
- * Observação importante:
- * HTML/JavaScript puro não consegue listar sozinho os arquivos de uma pasta.
- * Por isso, usamos um padrão numérico fixo: 1.jpeg até 30.jpeg.
- */
-const PASTA_BASE_FOTOS = 'img';
-const TOTAL_FOTOS_POR_PASTA = 30;
-const EXTENSOES_FOTOS = ['jpeg', 'JPEG', 'jpg', 'JPG', 'png', 'PNG', 'webp', 'WEBP'];
 const FOTO_FALLBACK = 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=60';
+const BASE_FOTOS = "img/";
 
-function gerarCaminhoFoto(nomePasta, numero, extensao) {
-    return `${PASTA_BASE_FOTOS}/${nomePasta}/${numero}.${extensao}`;
-}
-
-function testarImagem(src) {
-    return new Promise(resolve => {
-        const img = new Image();
-        img.onload = () => resolve(src);
-        img.onerror = () => resolve(null);
-        img.src = src;
-    });
-}
-
-async function encontrarFotoExistente(nomePasta, numero) {
-    for (const extensao of EXTENSOES_FOTOS) {
-        const src = gerarCaminhoFoto(nomePasta, numero, extensao);
-        const encontrada = await testarImagem(src);
-        if (encontrada) return encontrada;
-    }
-    return null;
-}
-
-// Otimização: para de tentar depois de 2 falhas seguidas, em vez de sempre
-// testar os 30 números x 4 extensões (até 120 requisições por imóvel).
-async function identificarFotosDaPasta(nomePasta, total = TOTAL_FOTOS_POR_PASTA) {
-    const imagens = [];
-    let falhasSeguidas = 0;
-    const LIMITE_FALHAS_SEGUIDAS = 2;
-
-    for (let numero = 1; numero <= total; numero++) {
-        const foto = await encontrarFotoExistente(nomePasta, numero);
-        if (foto) {
-            imagens.push(foto);
-            falhasSeguidas = 0;
-        } else {
-            falhasSeguidas++;
-            if (falhasSeguidas >= LIMITE_FALHAS_SEGUIDAS) break;
-        }
-    }
-
-    return imagens.length ? imagens : [FOTO_FALLBACK];
-}
-
-function gerarImagensDaPasta(nomePasta, total = TOTAL_FOTOS_POR_PASTA) {
-    // Lista provisória para o HTML já ter referência inicial.
-    // Ao carregar o site, identificarFotosDosImoveis() troca isso somente pelas fotos que existem de verdade.
-    const imagens = [];
-    for (let numero = 1; numero <= total; numero++) {
-        imagens.push(gerarCaminhoFoto(nomePasta, numero, 'jpeg'));
-    }
-    return imagens;
-}
-
-async function identificarFotosDosImoveis() {
-    await Promise.all(imoveis.map(async imovel => {
-        if (!imovel.pastaFotos) return;
-        imovel.imagens = await identificarFotosDaPasta(imovel.pastaFotos);
-    }));
+function fotosDoImovel(pasta, arquivos) {
+    return arquivos.map(arquivo => BASE_FOTOS + encodeURIComponent(pasta) + "/" + encodeURIComponent(arquivo));
 }
 
 function montarLinkWhatsApp(titulo) {
@@ -2131,8 +2190,8 @@ const imoveis = [
         vagas: 2,
         novo: false,
         descricao: "Casa de três quartos, sala, cozinha e banheiro, área de serviços e um amplo quintal. Lote de terreno com 300m2 Av. Suburbana, Bairro Itaipú, Belgord Roxo/RJ.IMÓVEL COM ESCRITURA REGISTRADA.",
-        pastaFotos: "Casa em Itaipú",
-        imagens: gerarImagensDaPasta("Casa em Itaipú"),
+        
+        imagens: fotosDoImovel("Casa em Itaipú", ["1.jpeg","2.jpeg","3.jpeg","4.jpeg","5.jpeg","6.jpeg","7.jpeg","8.jpeg","9.jpeg","10.jpeg","11.jpeg"]),
         linkZap: montarLinkWhatsApp("Casa em Itaipú"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2151,8 +2210,8 @@ const imoveis = [
         vagas: 1,
         novo: false,
         descricao: "O apto de Copa, na Atlântica, tem 400m², 6 qtos mas só 1 vaga na garagem apesar de ter um contrato em vigor de mais uma vaga alugada de terceiros. Ideal para famílias que desejam morar com conforto e fácil acesso aos principais pontos da cidade.",
-        pastaFotos: "Apartamento Copa",
-        imagens: gerarImagensDaPasta("Apartamento Copa"),
+        
+        imagens: fotosDoImovel("Apartamento Copa", ["5.jpeg","1.jpeg","2.jpeg","3.jpeg","4.jpeg","6.jpeg","7.jpeg","8.jpeg","9.jpeg","10.jpeg","11.jpeg","12.jpeg","13.jpeg","14.jpeg","15.jpeg","16.jpeg","17.jpeg","18.jpeg","19.jpeg","20.jpeg","21.jpeg"]),
         linkZap: montarLinkWhatsApp("Apartamento Copa"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2171,8 +2230,8 @@ const imoveis = [
         vagas: 0,
         novo: false,
         descricao: "Vendo dois apartamentos, cada um de 2 quartos, sala, cozinha e banheiro. (Próximo ao Restaurante Bauru, em Belford Roxo). Com localização estratégica e ótimo potencial para moradia ou investimento.",
-        pastaFotos: "Apartamento Proximo Bauru",
-        imagens: gerarImagensDaPasta("Apartamento Proximo Bauru"),
+        
+        imagens: fotosDoImovel("Apartamento Proximo Bauru", ["11.jpeg","1.jpeg","2.jpeg","3.jpeg","4.jpeg","5.jpeg","6.jpeg","7.jpeg","8.jpeg","9.jpeg","10.jpeg","12.jpeg"]),
         linkZap: montarLinkWhatsApp("Apartamento Próximo Bauru"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2191,8 +2250,8 @@ const imoveis = [
         vagas: 1,
         novo: true,
         descricao: "Vendo casa em Nova Piam - próxima a Vila Olímpica - 2 quartos, uma suíte, sala, cozinha, banheiro, área de serviços, área gourmet, piscina, terraço e garagem, ótima opção para quem busca um imóvel residencial em bairro tradicional da região.",
-        pastaFotos: "Casa em Nova Piam",
-        imagens: gerarImagensDaPasta("Casa em Nova Piam"),
+        
+        imagens: fotosDoImovel("Casa em Nova Piam", ["6.jpeg","1.jpeg","2.jpeg","3.jpeg","4.jpeg","5.jpeg","7.jpeg"]),
         linkZap: montarLinkWhatsApp("Casa em Nova Piam"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2211,8 +2270,8 @@ const imoveis = [
         vagas: 1,
         novo: false,
         descricao: "Vendo casa (sobrado), em Nilópolis de 2 quartos, sala, cozinha e banheiro, garagem. (Com escritura) indicada para quem procura uma oportunidade residencial na Baixada Fluminense.",
-        pastaFotos: "Casa Nilopolis",
-        imagens: gerarImagensDaPasta("Casa Nilopolis"),
+        
+        imagens: fotosDoImovel("Casa Nilopolis", ["8.jpeg","1.jpeg","2.jpeg","3.jpeg","4.jpeg","5.jpeg","6.jpeg","7.jpeg","9.jpeg","10.jpeg","11.jpeg","12.jpeg"]),
         linkZap: montarLinkWhatsApp("Casa Nilópolis"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2231,8 +2290,8 @@ const imoveis = [
         vagas: 0,
         novo: false,
         descricao: "Vendo Galpão no Centro de Belford Roxo/RJ, com 260m2.",
-        pastaFotos: "Galpao Belford Roxo",
-        imagens: gerarImagensDaPasta("Galpao Belford Roxo"),
+        
+        imagens: fotosDoImovel("Galpao Belford Roxo", ["2.jpeg","1.jpeg","3.jpeg","4.jpeg"]),
         linkZap: montarLinkWhatsApp("Galpao Belford Roxo"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2251,8 +2310,8 @@ const imoveis = [
         vagas: 0,
         novo: false,
         descricao: "Vendo prédio com seis apartamentos (dois por andar, no ponto para acabamento), na Rua Breno de Souza Alves, Santa Maria, Belford Roxo, cada um de 1 quarto, sala, cozinha e banheiro. (Com escritura).",
-        pastaFotos: "Predio a venda",
-        imagens: gerarImagensDaPasta("Predio a venda"),
+        
+        imagens: fotosDoImovel("Predio a venda", ["1.jpeg"]),
         linkZap: montarLinkWhatsApp("Prédio à Venda"),
         mapaLink: mapaPadraoBelfordRoxo
     },
@@ -2273,11 +2332,9 @@ imoveis.forEach(imovel => {
 });
 
 // ─── STATE ───────────────────────────────────────────
-let filtroAtivo = 'todos';
 let tabAtiva = 'todos';
 let favoritos = JSON.parse(localStorage.getItem('jc_favoritos') || '[]');
-let cardSlideTimers = [];
-let modalSlideTimer = null;
+let focoAntesDoModal = null;
 let modalImovelAtual = null;
 let modalFotoAtual = 0;
 
@@ -2306,14 +2363,9 @@ const amenidadesLista = [
 ];
 
 // ─── RENDER CARDS ────────────────────────────────────
-function limparSlidesCards() {
-    cardSlideTimers.forEach(timer => clearInterval(timer));
-    cardSlideTimers = [];
-}
-
 function renderCards(lista) {
-    limparSlidesCards();
     const container = document.getElementById('lista-imoveis');
+    document.getElementById('total-imoveis').textContent = lista.length === 1 ? '1 imóvel' : `${lista.length} imóveis`;
     if (lista.length === 0) {
         container.innerHTML = `<div class="empty-state"><i class="fas fa-home"></i><h3 style="color:var(--navy);margin-bottom:8px">Nenhum imóvel encontrado</h3><p>Tente outros filtros ou entre em contato pelo WhatsApp.</p><a href="https://wa.me/5521964495359" target="_blank" class="btn-primary" style="display:inline-flex;margin-top:20px"><i class="fab fa-whatsapp"></i> Falar com Corretor</a></div>`;
         return;
@@ -2327,24 +2379,24 @@ function renderCards(lista) {
         return `
         <div class="card" onclick="abrirModal(${im.id})">
             <div class="card-img-wrapper">
-                <img src="${imgSrc}" alt="${im.titulo}" class="foto-imovel" id="card-img-${im.id}" data-index="0" onerror="this.src=FOTO_FALLBACK">
+                <img src="${imgSrc}" alt="${im.titulo}" class="foto-imovel" loading="lazy" decoding="async" id="card-img-${im.id}" data-index="0" onerror="this.onerror=null;this.src=FOTO_FALLBACK">
                 ${temGaleria ? `
                     <button class="card-gallery-btn prev" onclick="trocarFotoCard(event, ${im.id}, -1)" title="Foto anterior"><i class="fas fa-chevron-left"></i></button>
                     <button class="card-gallery-btn next" onclick="trocarFotoCard(event, ${im.id}, 1)" title="Próxima foto"><i class="fas fa-chevron-right"></i></button>
                     <div class="card-gallery-counter" id="card-counter-${im.id}">1/${im.imagens.length}</div>
                 ` : ''}
                 <div class="card-badges"><span class="badge badge-tipo">${im.tipo}</span>${badgeFinalidade}${badgeNovo}</div>
-                <button class="card-fav ${isFav ? 'active' : ''}" onclick="toggleFav(event, ${im.id})" title="${isFav ? 'Remover dos favoritos' : 'Favoritar'}">
+                <button id="card-fav-${im.id}" aria-pressed="${isFav}" class="card-fav ${isFav ? 'active' : ''}" onclick="toggleFav(event, ${im.id})" title="${isFav ? 'Remover dos favoritos' : 'Favoritar'}">
                     <i class="${isFav ? 'fas' : 'far'} fa-heart"></i>
                 </button>
             </div>
             <div class="card-content">
-                <div class="card-title">${im.titulo}</div>
+                <div class="card-title"><button type="button" class="card-details" onclick="event.stopPropagation(); abrirModal(${im.id})">${im.titulo}</button></div>
                 <div class="card-location"><i class="fas fa-map-marker-alt"></i>${im.bairro}, ${im.cidade}</div>
                 <div class="card-features">
                     <span class="card-feature"><i class="fas fa-bed"></i> ${im.quartos} quartos</span>
                     <span class="card-feature"><i class="fas fa-bath"></i> ${im.banheiros} banheiro${im.banheiros>1?'s':''}</span>
-                    <span class="card-feature"><i class="fas fa-ruler-combined"></i> ${im.area}m²</span>
+                    ${im.area > 0 ? `<span class="card-feature"><i class="fas fa-ruler-combined"></i> ${im.area} m²</span>` : ''}
                     ${im.vagas ? `<span class="card-feature"><i class="fas fa-car"></i> ${im.vagas} vaga${im.vagas>1?'s':''}</span>` : ''}
                 </div>
                 <div class="card-footer">
@@ -2354,15 +2406,6 @@ function renderCards(lista) {
             </div>
         </div>`;
     }).join('');
-    iniciarSlidesCards(lista);
-}
-
-function iniciarSlidesCards(lista) {
-    lista.forEach(im => {
-        if (!im.imagens || im.imagens.length <= 1) return;
-        const timer = setInterval(() => trocarFotoCard(null, im.id, 1), 10000);
-        cardSlideTimers.push(timer);
-    });
 }
 
 function trocarFotoCard(event, id, direcao) {
@@ -2379,26 +2422,25 @@ function trocarFotoCard(event, id, direcao) {
     if (counter) counter.textContent = `${novo + 1}/${im.imagens.length}`;
 }
 
-async function carregarImoveis() {
-    const container = document.getElementById('lista-imoveis');
-    if (container) {
-        container.innerHTML = `<div class="empty-state"><i class="fas fa-spinner fa-spin"></i><h3 style="color:var(--navy);margin-bottom:8px">Carregando fotos dos imóveis...</h3><p>Validando automaticamente as imagens disponíveis nas pastas.</p></div>`;
-    }
-
-    await identificarFotosDosImoveis();
+function carregarImoveis() {
     renderCards(imoveis);
     renderAmenidades();
 }
 
 // ─── FILTROS ─────────────────────────────────────────
+function normalizarBusca(texto) {
+    return texto.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+}
+
 function filtrar() {
+    document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
     const tipo = document.getElementById('filtro-tipo').value;
-    const bairro = document.getElementById('busca-bairro').value.trim().toLowerCase();
+    const bairro = normalizarBusca(document.getElementById('busca-bairro').value.trim());
     const precoMax = document.getElementById('filtro-preco').value;
     const quartos = document.getElementById('filtro-quartos').value;
     let resultado = imoveis.filter(im => {
         if (tipo !== 'todos' && im.tipo !== tipo) return false;
-        if (bairro && !im.bairro.toLowerCase().includes(bairro) && !im.cidade.toLowerCase().includes(bairro)) return false;
+        if (bairro && !normalizarBusca(im.bairro).includes(bairro) && !normalizarBusca(im.cidade).includes(bairro)) return false;
         if (precoMax && im.preco > parseInt(precoMax)) return false;
         if (quartos && im.quartos < parseInt(quartos)) return false;
         if (tabAtiva === 'comprar' && im.finalidade !== 'venda') return false;
@@ -2412,7 +2454,6 @@ function filtrar() {
 }
 
 function setFilter(tipo, btn) {
-    filtroAtivo = tipo;
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     let resultado = tipo === 'todos' ? imoveis : imoveis.filter(im => im.tipo === tipo || im.finalidade === tipo);
@@ -2439,7 +2480,10 @@ function toggleFav(event, id) {
     if (idx === -1) { favoritos.push(id); showToast('❤ Adicionado aos favoritos!'); }
     else { favoritos.splice(idx, 1); showToast('Removido dos favoritos'); }
     localStorage.setItem('jc_favoritos', JSON.stringify(favoritos));
-    const btn = event.currentTarget;
+    const btn = document.getElementById('card-fav-' + id);
+    if (!btn) return;
+    btn.setAttribute('aria-pressed', String(favoritos.includes(id)));
+    btn.title = favoritos.includes(id) ? 'Remover dos favoritos' : 'Favoritar';
     btn.classList.toggle('active', favoritos.includes(id));
     btn.querySelector('i').className = favoritos.includes(id) ? 'fas fa-heart' : 'far fa-heart';
 }
@@ -2451,15 +2495,15 @@ function abrirModal(id) {
 
     modalImovelAtual = im;
     modalFotoAtual = 0;
-    clearInterval(modalSlideTimer);
+    focoAntesDoModal = document.activeElement;
 
     const thumbsHTML = im.imagens.map((src, i) =>
-        `<img src="${src}" class="modal-thumb ${i === 0 ? 'active' : ''}" onerror="this.style.display='none'" onclick="trocarFotoModal(${i})" alt="Foto ${i+1}">`
+        `<button type="button" class="modal-thumb ${i === 0 ? 'active' : ''}" aria-label="Ver foto ${i + 1}" aria-current="${i === 0}" onclick="trocarFotoModal(${i})"><img src="${src}" loading="lazy" decoding="async" alt=""></button>`
     ).join('');
 
     document.getElementById('modal-body').innerHTML = `
         <div class="modal-gallery">
-            <img src="${im.imagens[0]}" alt="${im.titulo}" class="modal-main-img" id="modal-main-img" onerror="this.src=FOTO_FALLBACK">
+            <img src="${im.imagens[0]}" alt="${im.titulo}" class="modal-main-img" id="modal-main-img" onerror="this.onerror=null;this.src=FOTO_FALLBACK">
             ${im.imagens.length > 1 ? `
                 <button class="modal-gallery-btn prev" onclick="navegarFotoModal(event, -1)" title="Foto anterior"><i class="fas fa-chevron-left"></i></button>
                 <button class="modal-gallery-btn next" onclick="navegarFotoModal(event, 1)" title="Próxima foto"><i class="fas fa-chevron-right"></i></button>
@@ -2470,7 +2514,7 @@ function abrirModal(id) {
         <div class="modal-body">
             <div class="modal-header">
                 <div>
-                    <h2 class="modal-title">${im.titulo}</h2>
+                    <h2 class="modal-title" id="modal-title">${im.titulo}</h2>
                     <div class="modal-location"><i class="fas fa-map-marker-alt" style="color:var(--gold)"></i>${im.bairro}, ${im.cidade} – RJ</div>
                 </div>
                 <div class="modal-price">
@@ -2481,15 +2525,15 @@ function abrirModal(id) {
             <div class="modal-features">
                 <div class="modal-feature"><i class="fas fa-bed"></i> ${im.quartos} Quartos</div>
                 <div class="modal-feature"><i class="fas fa-bath"></i> ${im.banheiros} Banheiro${im.banheiros>1?'s':''}</div>
-                <div class="modal-feature"><i class="fas fa-ruler-combined"></i> ${im.area}m²</div>
+                ${im.area > 0 ? `<div class="modal-feature"><i class="fas fa-ruler-combined"></i> ${im.area} m²</div>` : ''}
                 ${im.vagas ? `<div class="modal-feature"><i class="fas fa-car"></i> ${im.vagas} Vaga${im.vagas>1?'s':''}</div>` : ''}
                 <div class="modal-feature"><i class="fas fa-tag"></i> ${im.finalidade === 'venda' ? 'Venda' : 'Locação'}</div>
             </div>
             <div class="modal-desc"><h4>Sobre o imóvel</h4><p>${im.descricao}</p></div>
-            <div class="modal-map"><h4>Localização aproximada</h4><iframe src="${im.mapaLink}" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            <div class="modal-map"><h4>Localização aproximada</h4><iframe title="Localização aproximada do imóvel" src="${im.mapaLink}" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
             <div class="modal-actions">
                 <a href="${im.linkZap}" target="_blank" class="btn-zap-modal"><i class="fab fa-whatsapp" style="font-size:1.2rem"></i>Agendar Visita pelo WhatsApp</a>
-                <button class="btn-share" onclick="compartilhar('${im.titulo}')"><i class="fas fa-share-alt"></i> Compartilhar</button>
+                <button class="btn-share" onclick="compartilhar(${im.id})"><i class="fas fa-share-alt"></i> Compartilhar</button>
                 <button class="btn-share" onclick="toggleFavModal(${im.id})" id="fav-modal-btn-${im.id}">
                     <i class="${favoritos.includes(im.id) ? 'fas' : 'far'} fa-heart" style="color:${favoritos.includes(im.id)?'#e74c3c':'inherit'}"></i>
                     ${favoritos.includes(im.id) ? 'Salvo' : 'Salvar'}
@@ -2499,18 +2543,17 @@ function abrirModal(id) {
     document.getElementById('modal-overlay').classList.add('open');
     document.body.style.overflow = 'hidden';
 
-    if (im.imagens.length > 1) {
-        modalSlideTimer = setInterval(() => navegarFotoModal(null, 1), 10000);
-    }
+    document.querySelector('.modal-close').focus();
 }
 
 function fecharModal() {
-    clearInterval(modalSlideTimer);
-    modalSlideTimer = null;
+    if (!modalImovelAtual) return;
     modalImovelAtual = null;
     modalFotoAtual = 0;
     document.getElementById('modal-overlay').classList.remove('open');
-    document.body.style.overflow = 'auto';
+    document.body.style.overflow = '';
+    focoAntesDoModal?.focus();
+    focoAntesDoModal = null;
 }
 
 function handleOverlayClick(e) {
@@ -2530,7 +2573,10 @@ function trocarFotoModal(index) {
     document.getElementById('modal-main-img').src = modalImovelAtual.imagens[index];
     const counter = document.getElementById('modal-gallery-counter');
     if (counter) counter.textContent = `${index + 1}/${modalImovelAtual.imagens.length}`;
-    document.querySelectorAll('.modal-thumb').forEach((t, i) => t.classList.toggle('active', i === index));
+    document.querySelectorAll('.modal-thumb').forEach((thumb, i) => {
+        thumb.classList.toggle('active', i === index);
+        thumb.setAttribute('aria-current', String(i === index));
+    });
 }
 
 function trocarFoto(thumb, src) {
@@ -2546,9 +2592,26 @@ function toggleFavModal(id) {
     if (btn) btn.innerHTML = `<i class="${favoritos.includes(id) ? 'fas' : 'far'} fa-heart" style="color:${favoritos.includes(id)?'#e74c3c':'inherit'}"></i> ${favoritos.includes(id) ? 'Salvo' : 'Salvar'}`;
 }
 
-function compartilhar(titulo) {
-    if (navigator.share) navigator.share({ title: titulo, text: `Veja este imóvel: ${titulo}`, url: window.location.href });
-    else navigator.clipboard.writeText(window.location.href).then(() => showToast('Link copiado!'));
+async function compartilhar(id) {
+    if (window.location.protocol === 'file:') {
+        showToast('Abra a versão publicada do site para compartilhar um imóvel.');
+        return;
+    }
+
+    const imovel = imoveis.find(item => item.id === id);
+    const url = new URL(window.location.href);
+    url.hash = 'imovel-' + id;
+
+    try {
+        if (navigator.share) {
+            await navigator.share({ title: imovel.titulo, url: url.href });
+        } else {
+            await navigator.clipboard.writeText(url.href);
+            showToast('Link copiado!');
+        }
+    } catch (erro) {
+        if (erro.name !== 'AbortError') window.prompt('Copie o link do imóvel:', url.href);
+    }
 }
 
 // ─── ANUNCIAR: AMENIDADES ────────────────────────────
@@ -2556,19 +2619,12 @@ function renderAmenidades() {
     const grid = document.getElementById('amenidades-grid');
     if (!grid) return;
     grid.innerHTML = amenidadesLista.map((a, i) => `
-        <label class="amenidade-item" id="am-label-${i}" onclick="toggleAmenidade(${i})">
-            <input type="checkbox" id="am-${i}">
+        <label class="amenidade-item" id="am-label-${i}" >
+            <input type="checkbox" id="am-${i}" onchange="this.parentElement.classList.toggle('checked', this.checked)">
             <i class="fas ${a.icon}"></i>
             ${a.label}
         </label>
     `).join('');
-}
-
-function toggleAmenidade(i) {
-    const label = document.getElementById(`am-label-${i}`);
-    const cb = document.getElementById(`am-${i}`);
-    cb.checked = !cb.checked;
-    label.classList.toggle('checked', cb.checked);
 }
 
 function getAmenidadesSelecionadas() {
@@ -2733,6 +2789,10 @@ function validarEtapa(etapa) {
     return true;
 }
 
+function escaparTexto(texto) {
+    return texto.replace(/[&<>]/g, caractere => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[caractere]);
+}
+
 function gerarReview() {
     const tipo = document.getElementById('an-tipo').value;
     const endereco = document.getElementById('an-endereco').value;
@@ -2759,24 +2819,24 @@ function gerarReview() {
             <div class="review-card-title"><i class="fas fa-tag"></i> Finalidade & Tipo</div>
             <div class="review-grid">
                 <div class="review-item"><div class="review-item-label">Finalidade</div><div class="review-item-value">${finalidadeSelecionada === 'venda' ? '🏠 Venda' : '🔑 Locação'}</div></div>
-                <div class="review-item"><div class="review-item-label">Tipo</div><div class="review-item-value">${tipo}</div></div>
+                <div class="review-item"><div class="review-item-label">Tipo</div><div class="review-item-value">${escaparTexto(tipo)}</div></div>
             </div>
         </div>
         <div class="review-card">
             <div class="review-card-title"><i class="fas fa-map-marker-alt"></i> Localização & Valor</div>
             <div class="review-grid">
-                <div class="review-item"><div class="review-item-label">Endereço</div><div class="review-item-value">${endereco}</div></div>
-                <div class="review-item"><div class="review-item-label">Bairro / Cidade</div><div class="review-item-value">${bairro}, ${cidade}</div></div>
-                <div class="review-item"><div class="review-item-label">Valor</div><div class="review-item-value" style="color:var(--gold)">R$ ${valor}</div></div>
+                <div class="review-item"><div class="review-item-label">Endereço</div><div class="review-item-value">${escaparTexto(endereco)}</div></div>
+                <div class="review-item"><div class="review-item-label">Bairro / Cidade</div><div class="review-item-value">${escaparTexto(bairro)}, ${escaparTexto(cidade)}</div></div>
+                <div class="review-item"><div class="review-item-label">Valor</div><div class="review-item-value" style="color:var(--gold)">R$ ${escaparTexto(valor)}</div></div>
             </div>
         </div>
         <div class="review-card">
             <div class="review-card-title"><i class="fas fa-home"></i> Características</div>
             <div class="review-grid">
-                <div class="review-item"><div class="review-item-label">Quartos</div><div class="review-item-value">${quartos}</div></div>
-                <div class="review-item"><div class="review-item-label">Banheiros</div><div class="review-item-value">${banheiros}</div></div>
-                <div class="review-item"><div class="review-item-label">Vagas</div><div class="review-item-value">${vagas}</div></div>
-                <div class="review-item"><div class="review-item-label">Área (m²)</div><div class="review-item-value">${area}</div></div>
+                <div class="review-item"><div class="review-item-label">Quartos</div><div class="review-item-value">${escaparTexto(quartos)}</div></div>
+                <div class="review-item"><div class="review-item-label">Banheiros</div><div class="review-item-value">${escaparTexto(banheiros)}</div></div>
+                <div class="review-item"><div class="review-item-label">Vagas</div><div class="review-item-value">${escaparTexto(vagas)}</div></div>
+                <div class="review-item"><div class="review-item-label">Área (m²)</div><div class="review-item-value">${escaparTexto(area)}</div></div>
             </div>
             ${amenidades.length > 0 ? `<div style="margin-top:12px;font-size:0.82rem;color:var(--gray-text)">${amenidades.map(a => `<span style="display:inline-block;background:rgba(232,169,32,0.12);border:1px solid rgba(232,169,32,0.3);color:var(--navy);padding:3px 10px;border-radius:50px;margin:3px;font-size:0.75rem;font-weight:600">${a}</span>`).join('')}</div>` : ''}
         </div>
@@ -2787,10 +2847,10 @@ function gerarReview() {
         <div class="review-card">
             <div class="review-card-title"><i class="fas fa-user"></i> Seus dados</div>
             <div class="review-grid">
-                <div class="review-item"><div class="review-item-label">Nome</div><div class="review-item-value">${nome}</div></div>
-                <div class="review-item"><div class="review-item-label">WhatsApp</div><div class="review-item-value">${whatsapp}</div></div>
-                <div class="review-item"><div class="review-item-label">E-mail</div><div class="review-item-value">${email}</div></div>
-                <div class="review-item"><div class="review-item-label">Melhor horário</div><div class="review-item-value">${horario}</div></div>
+                <div class="review-item"><div class="review-item-label">Nome</div><div class="review-item-value">${escaparTexto(nome)}</div></div>
+                <div class="review-item"><div class="review-item-label">WhatsApp</div><div class="review-item-value">${escaparTexto(whatsapp)}</div></div>
+                <div class="review-item"><div class="review-item-label">E-mail</div><div class="review-item-value">${escaparTexto(email)}</div></div>
+                <div class="review-item"><div class="review-item-label">Melhor horário</div><div class="review-item-value">${escaparTexto(horario)}</div></div>
             </div>
         </div>
     `;
@@ -2854,7 +2914,8 @@ Melhor horário: ${horario}`;
     document.getElementById('form-sucesso').classList.add('ativo');
     document.getElementById('form-nav').style.display = 'none';
 
-    window.open(url, '_blank');
+    document.getElementById('link-envio-anuncio').href = url;
+    window.open(url, '_blank', 'noopener');
 }
 
 // ─── TOAST ───────────────────────────────────────────
@@ -2876,19 +2937,45 @@ window.addEventListener('scroll', () => {
 
 // ─── MOBILE NAV ──────────────────────────────────────
 function toggleMobileNav() {
-    document.getElementById('mobile-nav').classList.toggle('open');
+    const aberto = document.getElementById('mobile-nav').classList.toggle('open');
+    document.getElementById('hamburger').setAttribute('aria-expanded', String(aberto));
 }
 function closeMobileNav() {
     document.getElementById('mobile-nav').classList.remove('open');
+    document.getElementById('hamburger').setAttribute('aria-expanded', 'false');
 }
 
 // ─── KEYBOARD ────────────────────────────────────────
 document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') fecharModal();
+    if (!modalImovelAtual) return;
+
+    if (e.key === 'Escape') {
+        fecharModal();
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        e.preventDefault();
+        navegarFotoModal(null, e.key === 'ArrowLeft' ? -1 : 1);
+    } else if (e.key === 'Tab') {
+        const controles = document.querySelectorAll('#modal-box button, #modal-box a[href], #modal-box iframe');
+        const primeiro = controles[0];
+        const ultimo = controles[controles.length - 1];
+
+        if (document.activeElement === (e.shiftKey ? primeiro : ultimo)) {
+            e.preventDefault();
+            (e.shiftKey ? ultimo : primeiro).focus();
+        }
+    }
 });
 
 // ─── INIT ─────────────────────────────────────────────
-window.onload = carregarImoveis;
+document.addEventListener('DOMContentLoaded', () => {
+    carregarImoveis();
+    const linkImovel = /^#imovel-(\d+)$/.exec(window.location.hash);
+    if (linkImovel) abrirModal(Number(linkImovel[1]));
+});
+document.getElementById('busca-imoveis').addEventListener('submit', event => {
+    event.preventDefault();
+    filtrar();
+});
 </script>
 </body>
 </html>
